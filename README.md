@@ -2,7 +2,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Syarat & Ketentuan - Tulungpoo</title>
+<title>Syarat & Ketentuan </title>
 
 <style>
 body {
@@ -61,11 +61,9 @@ li {
             <li>Detail tugas / barang</li>
         </ol>
     </li>
-
     <li><b>Area layanan</b><br>
         ITS & sekitarnya (Sukolilo, Keputih, Gebang, Mulyorejo).
     </li>
-
     <li><b>Biaya jasa</b>
         <ol>
             <li>Untuk jarak diatur per km: 10k</li>
@@ -73,7 +71,6 @@ li {
             <li>Untuk area PENS - ITS: 5k</li>
         </ol>
     </li>
-
     <li><b>Pembayaran</b>
         <ol>
             <li>Transfer / COD sesuai kesepakatan</li>
@@ -81,21 +78,18 @@ li {
             <li>Barang harga lebih dari 50k wajib DP 50%</li>
         </ol>
     </li>
-
     <li><b>Barang & tugas legal</b>
         <ol>
             <li>Tidak menerima barang ilegal</li>
             <li>Tidak menerima jasa melanggar hukum atau berbahaya</li>
         </ol>
     </li>
-
     <li><b>Pembatalan</b>
         <ol>
             <li>Pembatalan setelah konfirmasi → DP hangus</li>
             <li>Reschedule wajib konfirmasi</li>
         </ol>
     </li>
-
     <li><b>Tanggung jawab</b>
         <ol>
             <li>Kerusakan karena kelalaian kami → diganti</li>
@@ -103,7 +97,6 @@ li {
         </ol>
     </li>
 </ul>
-
 <div class="footer">
 © 2026 Tulungpoo ITS Raya
 </div>
